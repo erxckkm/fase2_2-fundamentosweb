@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-labelledby="titulo-roupa desc-roupa">
+  <title id="titulo-roupa">Roupa para cachorro de pequeno porte</title>
+  <desc id="desc-roupa">Ilustração de uma camiseta listrada azul e branca, em formato pensado para o corpo de um cão pequeno.</desc>
+  <rect width="300" height="300" rx="20" fill="#EAF4FB"/>
+  <!-- Corpo da roupinha -->
+  <path d="M90 110 L90 70 L130 90 L170 90 L210 70 L210 110 L195 120 L195 230 Q195 245 180 245 L120 245 Q105 245 105 230 L105 120 Z"
+        fill="#3E7CB1" stroke="#2C5C87" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Listras -->
+  <rect x="105" y="135" width="90" height="14" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="105" y="165" width="90" height="14" fill="#FFFFFF" opacity="0.85"/>
+  <rect x="105" y="195" width="90" height="14" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Gola -->
+  <ellipse cx="150" cy="92" rx="22" ry="10" fill="#2C5C87"/>
+  <!-- Patinha decorativa -->
+  <g fill="#F4A23E" opacity="0.9">
+    <circle cx="150" cy="205" r="10"/>
+    <circle cx="138" cy="190" r="5"/>
+    <circle cx="162" cy="190" r="5"/>
+    <circle cx="143" cy="178" r="4.5"/>
+    <circle cx="157" cy="178" r="4.5"/>
+  </g>
+</svg>

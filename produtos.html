@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop Amigo Fiel - Produtos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="skip-link">Saltar para o conteúdo principal</a>
+
+    <div id="wrapper-pagina">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-petshop" aria-label="Menu principal">
+            <div class="container">
+                <a class="navbar-brand fs-3" href="index.html">
+                    <i class="bi bi-heart-fill" aria-hidden="true"></i>
+                    PetShop Amigo Fiel
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menuNavegacao" aria-controls="menuNavegacao"
+                        aria-expanded="false" aria-label="Abrir menu de navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNavegacao">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços e Agendamento</a></li>
+                        <li class="nav-item"><a class="nav-link" href="cadastro.html">Cadastro</a></li>
+                        <li class="nav-item ms-lg-3">
+                            <span id="relogio-data" aria-live="off"></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal" class="container my-5">
+
+        <h1 class="text-center mb-4">Nossos Produtos</h1>
+        <p class="text-center text-muted mb-5">Tudo o que o seu pet precisa, em um só lugar.</p>
+
+        <section aria-labelledby="titulo-acessorios" class="mb-5">
+            <h2 id="titulo-acessorios" class="border-bottom pb-2 mb-4">
+                <i class="bi bi-bag-fill text-warning" aria-hidden="true"></i> Acessórios
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <article class="card card-produto h-100">
+                        <img src="imagens/roupa-pet.svg" class="card-img-top"
+                             alt="Ilustração de uma camiseta listrada azul e branca para cachorro de pequeno porte">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Roupa para Cachorro</h3>
+                            <p class="card-text">Roupa confortável para cães de pequeno porte.</p>
+                            <p class="preco mt-auto">R$ 59,90</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="card card-produto h-100">
+                        <img src="imagens/brinquedo.svg" class="card-img-top"
+                             alt="Ilustração de um brinquedo mordedor de borracha laranja em formato de osso">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Brinquedo Mordedor</h3>
+                            <p class="card-text">Brinquedo resistente para diversão do pet.</p>
+                            <p class="preco mt-auto">R$ 29,90</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-racoes" class="mb-5">
+            <h2 id="titulo-racoes" class="border-bottom pb-2 mb-4">
+                <i class="bi bi-egg-fried text-warning" aria-hidden="true"></i> Rações Não Perecíveis
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <article class="card card-produto h-100">
+                        <img src="imagens/imagensracao1.jpg" class="card-img-top"
+                             alt="Pacote de ração premium para cães adultos">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Ração Premium Cães</h3>
+                            <p class="card-text">Ração premium para cães adultos.</p>
+                            <p class="preco mt-auto">R$ 129,90</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="card card-produto h-100">
+                        <img src="imagens/imagensracao2.jpg" class="card-img-top"
+                             alt="Pacote de ração balanceada para gatos">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Ração para Gatos</h3>
+                            <p class="card-text">Ração balanceada para gatos.</p>
+                            <p class="preco mt-auto">R$ 99,90</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-higiene" class="mb-5">
+            <h2 id="titulo-higiene" class="border-bottom pb-2 mb-4">
+                <i class="bi bi-droplet-fill text-warning" aria-hidden="true"></i> Higiene e Limpeza
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <article class="card card-produto h-100">
+                        <img src="imagens/imagenstapete.jpg" class="card-img-top"
+                             alt="Pacote de tapetes higiênicos descartáveis, com 30 unidades">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Tapete Higiênico</h3>
+                            <p class="card-text">Pacote com 30 unidades.</p>
+                            <p class="preco mt-auto">R$ 49,90</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <article class="card card-produto h-100">
+                        <img src="imagens/imagensfralda.png" class="card-img-top"
+                             alt="Pacote de fraldas descartáveis para cães, marca Dog's Care">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h5 card-title">Fralda Pet</h3>
+                            <p class="card-text">Fraldas descartáveis para cães.</p>
+                            <p class="preco mt-auto">R$ 39,90</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="text-center">
+            <a href="servicos.html" class="btn btn-petshop btn-lg">
+                <i class="bi bi-calendar-check" aria-hidden="true"></i> Agendar banho ou tosa
+            </a>
+        </div>
+
+    </main>
+
+    <footer class="py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1">Desenvolvido por Erick Kauã Mello dos Santos</p>
+            <p class="mb-2">E-mail: <a href="mailto:contato@petshop.com">contato@petshop.com</a></p>
+            <nav aria-label="Links do rodapé">
+                <a href="index.html">Início</a> |
+                <a href="produtos.html">Produtos</a> |
+                <a href="servicos.html">Serviços</a> |
+                <a href="cadastro.html">Cadastro</a>
+            </nav>
+        </div>
+    </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

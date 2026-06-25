@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" role="img" aria-labelledby="titulo-brinquedo desc-brinquedo">
+  <title id="titulo-brinquedo">Brinquedo mordedor em formato de osso</title>
+  <desc id="desc-brinquedo">Ilustração de um brinquedo mordedor de borracha laranja em formato de osso, com textura para mastigação.</desc>
+  <rect width="300" height="300" rx="20" fill="#FDF1E7"/>
+  <!-- Osso -->
+  <path d="M95 150
+           a22 22 0 1 1 31 -31
+           a22 22 0 1 1 31 31
+           l46 46
+           a22 22 0 1 1 -31 31
+           a22 22 0 1 1 -31 -31
+           Z"
+        fill="#F4904A" stroke="#C96A28" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Marcas de mastigação -->
+  <g stroke="#C96A28" stroke-width="3" stroke-linecap="round" opacity="0.6">
+    <line x1="135" y1="150" x2="145" y2="160"/>
+    <line x1="150" y1="140" x2="160" y2="150"/>
+    <line x1="160" y1="160" x2="150" y2="170"/>
+  </g>
+  <!-- Brilho -->
+  <circle cx="112" cy="128" r="6" fill="#FFD9B0" opacity="0.8"/>
+</svg>

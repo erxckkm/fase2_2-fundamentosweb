@@ -1,0 +1,176 @@
+:root {
+  --cor-primaria: #F4904A;   /* laranja "patinha" - cor de destaque da marca */
+  --cor-primaria-escura: #C96A28;
+  --cor-secundaria: #3E7CB1; /* azul calmo, usado em links e detalhes */
+  --cor-fundo-claro: #FFF8F0;
+  --cor-texto: #3B2415;
+  --cor-sucesso: #4F9A47;
+}
+
+body {
+  font-family: "Segoe UI", Verdana, Arial, sans-serif;
+  background-color: var(--cor-fundo-claro);
+  color: var(--cor-texto);
+}
+
+html, body {
+  height: 100%;
+}
+#wrapper-pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main {
+  flex: 1 0 auto;
+}
+
+/* CABEÇALHO */ 
+.navbar-petshop {
+  background-color: var(--cor-primaria);
+}
+.navbar-petshop .navbar-brand,
+.navbar-petshop .nav-link {
+  color: #fff !important;
+  font-weight: 600;
+}
+.navbar-petshop .nav-link.active {
+  text-decoration: underline;
+}
+.navbar-petshop .nav-link:hover {
+  color: #FFE8D1 !important;
+}
+
+/* CARROSEL */
+#carrosselPrincipal img {
+  object-fit: cover;
+  width: 100%;
+  height: 380px;
+}
+@media (max-width: 576px) {
+  #carrosselPrincipal img {
+    height: 220px;
+  }
+}
+
+/* CARTÕES DE PRODUTO */
+.card-produto {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.card-produto:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+.card-produto img,
+.card-produto svg {
+  height: 200px;
+  object-fit: contain;
+  background-color: #fff;
+  padding: 0.5rem;
+}
+.card-produto .preco {
+  font-weight: 700;
+  color: var(--cor-primaria-escura);
+  font-size: 1.2rem;
+}
+
+/* BOTÕES CUSTOMIZADOS */
+.btn-petshop {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria-escura);
+  color: #fff;
+}
+.btn-petshop:hover {
+  background-color: var(--cor-primaria-escura);
+  border-color: var(--cor-primaria-escura);
+  color: #fff;
+}
+
+/* SEÇÃO DE SERVIÇOS */
+.servico-selecionado {
+  border: 3px solid var(--cor-secundaria) !important;
+  background-color: #EAF4FB;
+}
+
+/* RELÓGIO */
+#relogio-data {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+  padding: 4px 10px;
+  display: inline-block;
+}
+
+/* RODAPÉ */
+footer {
+  background-color: var(--cor-texto);
+  color: #f1e6d8;
+}
+footer a {
+  color: #FFD9A0;
+}
+footer a:hover {
+  color: #fff;
+}
+
+/* ACESSIBILIDADE */
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  z-index: -1;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  z-index: 1050;
+  background: #fff;
+  color: var(--cor-texto);
+  padding: 10px 16px;
+  border-radius: 6px;
+  box-shadow: 0 0 0 3px var(--cor-secundaria);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--cor-secundaria);
+  outline-offset: 2px;
+}
+
+/* FORMULÁRIOS */
+.secao-form {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.obrigatorio::after {
+  content: " *";
+  color: #c0392b;
+}
+
+/* MSG CONFIRMAÇÃO */
+.icone-sucesso {
+  color: var(--cor-sucesso);
+  font-size: 3rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-produto,
+  .carousel-item {
+    transition: none !important;
+  }
+}

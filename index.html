@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop Amigo Fiel - Início</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="skip-link">Saltar para o conteúdo principal</a>
+
+    <div id="wrapper-pagina">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-petshop" aria-label="Menu principal">
+            <div class="container">
+                <a class="navbar-brand fs-3" href="index.html">
+                    <i class="bi bi-heart-fill" aria-hidden="true"></i>
+                    PetShop Amigo Fiel
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#menuNavegacao" aria-controls="menuNavegacao"
+                        aria-expanded="false" aria-label="Abrir menu de navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuNavegacao">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Início</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="produtos.html">Produtos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicos.html">Serviços e Agendamento</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="cadastro.html">Cadastro</a>
+                        </li>
+                        <li class="nav-item ms-lg-3">
+                            <span id="relogio-data" aria-live="off"></span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="conteudo-principal">
+
+        <section aria-label="Destaques do petshop">
+            <div id="carrosselPrincipal" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselPrincipal" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1: Boas-vindas"></button>
+                    <button type="button" data-bs-target="#carrosselPrincipal" data-bs-slide-to="1"
+                            aria-label="Slide 2: Banho e Tosa"></button>
+                    <button type="button" data-bs-target="#carrosselPrincipal" data-bs-slide-to="2"
+                            aria-label="Slide 3: Tele-busca e entrega"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imagens/banner-boasvindas.jpg"
+                             alt="Ilustração 1/3">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Seja bem-vindo(a)!</h2>
+                            <p>Cuidado e carinho para o seu melhor amigo.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagens/banner-banho.jpg"
+                             alt="Ilustração 2/3">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Banho e Tosa</h2>
+                            <p>Seu pet sempre limpo, cheiroso e feliz.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagens/banner-telebusca.jpg"
+                             alt="Ilustração 3/3">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h2>Tele-busca e Entrega</h2>
+                            <p>Buscamos e entregamos seu pet com agendamento.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselPrincipal" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Slide anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselPrincipal" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo slide</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <div class="row text-center g-4">
+                <div class="col-md-4">
+                    <div class="p-4 h-100 secao-form">
+                        <i class="bi bi-bag-heart-fill fs-1 text-warning" aria-hidden="true"></i>
+                        <h2 class="h5 mt-3">Conheça nossos produtos</h2>
+                        <p>Acessórios, rações e itens de higiene para o seu pet.</p>
+                        <a href="produtos.html" class="btn btn-petshop">Ver produtos</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 h-100 secao-form">
+                        <i class="bi bi-scissors fs-1 text-info" aria-hidden="true"></i>
+                        <h2 class="h5 mt-3">Banho, tosa e agendamento</h2>
+                        <p>Escolha o serviço e agende tele-busca ou entrega no local.</p>
+                        <a href="servicos.html" class="btn btn-petshop">Agendar serviço</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 h-100 secao-form">
+                        <i class="bi bi-clipboard2-pulse-fill fs-1 text-success" aria-hidden="true"></i>
+                        <h2 class="h5 mt-3">Cadastre-se</h2>
+                        <p>Cadastre seus dados e os dados do seu pet rapidamente.</p>
+                        <a href="cadastro.html" class="btn btn-petshop">Fazer cadastro</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-4 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1">Desenvolvido por Erick Kauã Mello dos Santos</p>
+            <p class="mb-2">E-mail: <a href="mailto:contato@petshop.com">contato@petshop.com</a></p>
+            <nav aria-label="Links do rodapé">
+                <a href="index.html">Início</a> |
+                <a href="produtos.html">Produtos</a> |
+                <a href="servicos.html">Serviços</a> |
+                <a href="cadastro.html">Cadastro</a>
+            </nav>
+        </div>
+    </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
